@@ -3,8 +3,10 @@ items:
         title: 'Veřejné knihovny'
         nesting: 0
         type: static-page
+        url: null
         code: ''
         reference: pro-knihovny-verejne-knihovny
+        cmsPage: null
         replace: 0
         viewBag:
             isHidden: '0'
@@ -27,8 +29,10 @@ items:
         title: 'Informace pro knihovny'
         nesting: 0
         type: static-page
+        url: null
         code: ''
         reference: pro-knihovny-informace-pro-knihovny
+        cmsPage: null
         replace: 0
         viewBag:
             isHidden: '0'
@@ -38,11 +42,22 @@ items:
         title: 'Základní dokumenty'
         nesting: 0
         type: static-page
+        url: null
         code: ''
         reference: pro-knihovny-zakladni-dokumenty
+        cmsPage: null
         replace: 0
         viewBag:
             isHidden: '0'
             cssClass: ''
             isExternal: '0'
+    -
+        title: 'BOOKSTART - s knížkou do života'
+        type: url
+        url: 'https://www.sknizkoudozivota.cz/metodiky/'
+        code: ''
+        viewBag:
+            isHidden: '0'
+            cssClass: ''
+            isExternal: '1'
 name: 'Regionální služby'
